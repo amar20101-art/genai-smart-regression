@@ -1,0 +1,8 @@
+TestName,Description
+AUTH_Login_Validation,Validates user authentication scenarios
+AUTH_Password_Reset,Validates password reset workflows
+BILL_Invoice_Generation,Validates invoice generation logic
+BILL_Payment_Processing,Validates payment processing flows
+SCHED_Appointment_Creation,Validates appointment scheduling
+SCHED_Notification_Trigger,Validates notification triggers
+TXN_Transaction_Reversal,Validates transaction reversal logic
